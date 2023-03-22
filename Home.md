@@ -16,7 +16,8 @@ change database config with :
 `DB_CONNECTION=sqlite` <br />
 `DB_HOST=127.0.0.1`
 
-Create Databse Sqllite on directory **database** file format = **database.sqlite**
+Create Databse Sqllite on directory **database** <br /> <br />
+file format = **database.sqlite**
 
 ***
 ## Running with data dummy
